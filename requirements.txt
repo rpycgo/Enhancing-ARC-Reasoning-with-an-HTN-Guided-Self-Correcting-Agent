@@ -1,0 +1,9 @@
+google-genai                  1.46.
+langchain                     0.3.21
+langchain-google-genai        2.1.12
+langgraph                     0.6.1
+matplotlib                    3.8.3
+numpy                         1.26.
+pydantic                      2.11.
+python-dotenv                 1.2.1
+PyYAML                        6.0.3

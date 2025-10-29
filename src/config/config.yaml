@@ -1,0 +1,8 @@
+max_attempts: 2
+max_concurrency: 2
+max_output: 10
+model_name: "gemini-2.5-flash"
+temperature: 0.7
+folder_names: ["problems"]
+targets: ["train"]
+results_filename: results
